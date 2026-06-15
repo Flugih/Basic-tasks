@@ -1,0 +1,18 @@
+--- EachAverageGrade ---
+Student: Петрова Average grade: 2.00 (плохо)
+Student: Сидоров Average grade: 5.00 (отлично)
+Student: Смирнов Average grade: 4.00 (хорошо)
+
+--- EachObjectAverageGrade ---
+Subject: Английский Average grade: 5.00
+Subject: Математика Average grade: 4.00
+Subject: Сети Average grade: 3.50
+
+--- ExcelentAndNotExcellentStudents ---
+Student: Сидоров is excellent student, all 5
+Student: Петрова is a bad student, have 2
+
+--- AverageGradeRating ---
+Student: Сидоров Average grade: 5.00
+Student: Смирнов Average grade: 4.00
+Student: Петрова Average grade: 2.00

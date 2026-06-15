@@ -1,0 +1,7 @@
+========== ВСЕ УНИКАЛЬНЫЕ EMAIL ==========
+ivanov@mail.ru
+novikov@mail.ru
+petrova@gmail.com
+
+========== EMAIL В НЕСКОЛЬКИХ ФАЙЛАХ ==========
+petrova@gmail.com (встречается в 2 файлах)
